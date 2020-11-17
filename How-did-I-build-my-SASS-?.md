@@ -1,7 +1,7 @@
 ## Parts needed:
 
-* large Yoga block
-* boundaries made from wood
+* large Yoga block (290mm x 52mm x 124mm)
+* boundaries made from wood (1.9mm x 9.2cm x 12.4cm)
 * 4 x EM272 electret condenser microphone capsules (preferably matched for sensitivity)
 * good shielded audio cable (eg. Mogami 2697 balanced miniature cable)
 * 2 x Neutrik male XLR plugs
