@@ -12,8 +12,10 @@
 
 ## Dimensions
 
-[Dimension](https://user-images.githubusercontent.com/14326464/99445042-50200c00-291d-11eb-9111-cd7ab837c2ad.png)
-[Acoustic foam](https://user-images.githubusercontent.com/14326464/99445018-472f3a80-291d-11eb-808b-a641d9509344.png)
+![](https://user-images.githubusercontent.com/14326464/99445042-50200c00-291d-11eb-9111-cd7ab837c2ad.png)
+Dimensions of the DIY SASS built by DD4WH
+![](https://user-images.githubusercontent.com/14326464/99445018-472f3a80-291d-11eb-808b-a641d9509344.png)
+Front view of my DIY SASS
 
 
 
