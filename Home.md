@@ -1,3 +1,5 @@
+SASS - Stereo Ambient Sampling System
+
 My aim was to build a DIY stereo microphone system in order to capture nature sounds (in natural habitats, and hopefully full of animal vocalizations) with highly accurate spatial localization.
 
 During an extensive internet research, I found several mentions of the SASS system, formerly commercially produced by Crown International Inc. and in a different flavour by Wildtronics (creatively called SAAM).
