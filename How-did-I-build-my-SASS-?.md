@@ -29,6 +29,9 @@ Front view of my DIY SASS
 * solder the mics in parallel to one cable end (for details look [HERE](https://caperteebirder.com/wp-content/uploads/2017/05/DIY-em172-parallel-wiring-1.jpg) )
 * drill holes for the cables into the yoga block
 * put cables through yoga block
+
+![](https://user-images.githubusercontent.com/14326464/99446318-25cf4e00-291f-11eb-9482-d02d2435a2f9.png)
+
 * solder electrolytic capacitor and resistor and GND connection to XLR plug (for details look [HERE](https://tombenedict.wordpress.com/2016/03/05/diy-microphone-em172-capsule-and-xlr-plug/) )
 
 ![](https://user-images.githubusercontent.com/14326464/99445054-557d5680-291d-11eb-8795-7b3cc05c3e88.png)
