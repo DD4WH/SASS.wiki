@@ -10,6 +10,13 @@
 * acoustic foam block ["should block frequencies above 1200Hz by more than 3dB per inch"]. I used "Basotect", but that is probably overkill 
 * aluminium or metal sheet (<= 0.8mm thick), 150mm x 400mm
 
+## Dimensions
+
+https://user-images.githubusercontent.com/14326464/99445042-50200c00-291d-11eb-9111-cd7ab837c2ad.png
+
+
+
+
 ## Assembly
 
 * drill two holes each into each of the wood boundaries for the mics. It is essential that the mics are flush with the boundary surface
