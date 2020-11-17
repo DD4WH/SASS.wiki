@@ -15,3 +15,7 @@
 * drill two holes each into each of the wood boundaries for the mics. It is essential that the mics are flush with the boundary surface
 * fix the mics
 * solder the mics in parallel to one cable end (for details look [HERE](https://caperteebirder.com/wp-content/uploads/2017/05/DIY-em172-parallel-wiring-1.jpg) )
+* drill holes for the cables into the yoga block
+* put cables through yoga block
+* solder electrolytic capacitor and resistor and GND connection to XLR plug
+* solder cable ends to aproppriate connections on the XLR [HERE](https://tombenedict.wordpress.com/2016/03/05/diy-microphone-em172-capsule-and-xlr-plug/)
