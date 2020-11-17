@@ -1,16 +1,16 @@
 ## Original description
 
-Billingsley, M. & B. Bartlett (1990): Practical field recording applications: an improved stereo microphone array using boundary technology. - Journal of Audio Engineering Society 38(7/8): 553-565.
+**Billingsley, M. & B. Bartlett** (1990): Practical field recording applications: an improved stereo microphone array using boundary technology. - Journal of Audio Engineering Society 38(7/8): 553-565.
 
-Bartlett, B. & M. Billingsley (1990): An improved stereo microphone array using boundary technology: theoretical aspects. - Journal of Audio Engineering Society 38(7/8): 543-552.
+**Bartlett, B. & M. Billingsley** (1990): An improved stereo microphone array using boundary technology: theoretical aspects. - Journal of Audio Engineering Society 38(7/8): 543-552.
 
-Billingsley, M.S.J.C. (1987): United States Patent 4,658,932: Simulated binaural recording system. [Apr. 21, 1987] [HERE](http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO2&Sect2=HITOFF&p=1&u=%2Fnetahtml%2FPTO%2Fsearch-bool.html&r=9&f=G&l=50&co1=AND&d=PTXT&s1=4658932&OS=4658932&RS=4658932)
+**Billingsley, M.S.J.C.** (1987): United States Patent 4,658,932: Simulated binaural recording system. [Apr. 21, 1987] [HERE](http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO2&Sect2=HITOFF&p=1&u=%2Fnetahtml%2FPTO%2Fsearch-bool.html&r=9&f=G&l=50&co1=AND&d=PTXT&s1=4658932&OS=4658932&RS=4658932)
 
 ## Commercial vendors (not available any more)
 
-Crown SASS-P MK II [HERE](http://coutant.org/sass/)
+**Crown SASS-P MK II** [HERE](http://coutant.org/sass/)
 
-Wildtronics SAAM [HERE](https://www.wildtronics.com/saam.html)
+**Wildtronics SAAM** [HERE](https://www.wildtronics.com/saam.html)
 
 ## Links to DIY-builders
 
