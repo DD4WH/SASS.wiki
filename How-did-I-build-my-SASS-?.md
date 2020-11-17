@@ -10,6 +10,9 @@
 * acoustic foam block ["should block frequencies above 1200Hz by more than 3dB per inch"]. I used "Basotect", but that is probably overkill 
 * aluminium or metal sheet (<= 0.8mm thick), 150mm x 400mm
 
+![](https://user-images.githubusercontent.com/14326464/99446302-1f40d680-291f-11eb-9c35-b113668342ae.png)
+
+
 ## Dimensions
 
 ![](https://user-images.githubusercontent.com/14326464/99445042-50200c00-291d-11eb-9111-cd7ab837c2ad.png)
