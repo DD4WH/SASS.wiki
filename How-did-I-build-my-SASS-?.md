@@ -2,9 +2,9 @@
 
 * large Yoga block
 * boundaries made from wood
-* 4 x EM272 electret condenser microphone capsules
-* good shielded audio cable
+* 4 x EM272 electret condenser microphone capsules (preferably matched for sensitivity)
+* good shielded audio cable (eg. Mogami 2697 balanced miniature cable)
 * 2 x Neutrik male XLR plugs
 * 2 x electrolytic capacitor at least 4.7µF 25V
 * 2 x 22 KOhms resistors
-
+* acoustic foam block ["should block frequencies above 1200Hz by more than 3dB per inch"]. I used "Basotect", but that is probably overkill 
