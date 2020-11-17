@@ -12,3 +12,6 @@
 
 ## Assembly
 
+* drill two holes each into each of the wood boundaries for the mics. It is essential that the mics are flush with the boundary surface
+* fix the mics
+* solder the mics in parallel to one cable end (for details look [HERE](https://caperteebirder.com/wp-content/uploads/2017/05/DIY-em172-parallel-wiring-1.jpg) )
