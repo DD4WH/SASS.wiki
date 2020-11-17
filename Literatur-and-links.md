@@ -8,7 +8,7 @@ Billingsley, M.S.J.C. (1987): United States Patent 4,658,932: Simulated binaural
 
 ## Commercial vendors (not available any more)
 
-Crown SASS
+Crown SASS-P MK II [HERE](http://coutant.org/sass/)
 
 Wildtronics SAAM [HERE](https://www.wildtronics.com/saam.html)
 
