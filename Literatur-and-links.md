@@ -4,8 +4,29 @@ Billingsley, M. & B. Bartlett (1990): Practical field recording applications: an
 
 Bartlett, B. & M. Billingsley (1990): An improved stereo microphone array using boundary technology: theoretical aspects. - Journal of Audio Engineering Society 38(7/8): 543-552.
 
-Billingsley, M.S.J.C. (1987): Untied States Patent 4,658,932: Simulated binaural recording system. [Apr. 21, 1987] [HERE](http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO2&Sect2=HITOFF&p=1&u=%2Fnetahtml%2FPTO%2Fsearch-bool.html&r=9&f=G&l=50&co1=AND&d=PTXT&s1=4658932&OS=4658932&RS=4658932)
+Billingsley, M.S.J.C. (1987): United States Patent 4,658,932: Simulated binaural recording system. [Apr. 21, 1987] [HERE](http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO2&Sect2=HITOFF&p=1&u=%2Fnetahtml%2FPTO%2Fsearch-bool.html&r=9&f=G&l=50&co1=AND&d=PTXT&s1=4658932&OS=4658932&RS=4658932)
+
+## Commercial vendors (not available any more)
+
+Crown SASS
+
+Wildtronics SAAM [HERE](https://www.wildtronics.com/saam.html)
 
 ## Links to DIY-builders
 
 Vicki Powys excellent description of her SASS-lite made from Yoga block foam material [HERE](https://caperteebirder.com/?page_id=284)
+
+DIY SASS lite [HERE](https://www.blackhole-factory.com/diy-sass-lite/)
+
+DIY SASS built from a second hand Samsonite case [HERE](https://www.evocativesound.com/my-diy-sass-microphone-rig/)
+
+DIY SASS built from foam and hold together by Gaffer tape [HERE](https://acousticnature.com/journal/how-to-record-binaural-audio)
+
+Modified original case SASS [HERE](https://musicofnature.com/binaural-recording/)
+
+Comparisons between different stereo recording systems [HERE](http://awsrg.org.au/ambisonic-vs-sass-vs-iso-binaural-vs-ms-microphone-rig-comparison/)
+
+
+ 
+  
+
