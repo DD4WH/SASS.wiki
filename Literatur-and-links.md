@@ -1,8 +1,8 @@
 ## Original description
 
-**Billingsley, M. & B. Bartlett** (1990): Practical field recording applications: an improved stereo microphone array using boundary technology. - Journal of Audio Engineering Society 38(7/8): 553-565.
+**Billingsley, M. & B. Bartlett** (1990): Practical field recording applications: an improved stereo microphone array using boundary technology. - Journal of Audio Engineering Society 38(7/8): 553-565. [HERE](https://sci-hub.se/10.0000/www.aes.org/6019)
 
-**Bartlett, B. & M. Billingsley** (1990): An improved stereo microphone array using boundary technology: theoretical aspects. - Journal of Audio Engineering Society 38(7/8): 543-552.
+**Bartlett, B. & M. Billingsley** (1990): An improved stereo microphone array using boundary technology: theoretical aspects. - Journal of Audio Engineering Society 38(7/8): 543-552. [HERE](https://sci-hub.se/10.0000/www.aes.org/6020)
 
 **Billingsley, M.S.J.C.** (1987): United States Patent 4,658,932: Simulated binaural recording system. [Apr. 21, 1987] [HERE](http://patft.uspto.gov/netacgi/nph-Parser?Sect1=PTO2&Sect2=HITOFF&p=1&u=%2Fnetahtml%2FPTO%2Fsearch-bool.html&r=9&f=G&l=50&co1=AND&d=PTXT&s1=4658932&OS=4658932&RS=4658932)
 
