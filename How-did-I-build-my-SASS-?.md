@@ -27,5 +27,8 @@ Front view of my DIY SASS
 * drill holes for the cables into the yoga block
 * put cables through yoga block
 * solder electrolytic capacitor and resistor and GND connection to XLR plug (for details look [HERE](https://tombenedict.wordpress.com/2016/03/05/diy-microphone-em172-capsule-and-xlr-plug/) )
+
 ![](https://user-images.githubusercontent.com/14326464/99445054-557d5680-291d-11eb-8795-7b3cc05c3e88.png)
+
+Adjust the resistor value to your needs. For my Marantz PMD661 recorder with 4.2kOhms input impedance I can measure 8.2 Volts at the EM272 mic with 22kOhms resitors
 * solder cable ends to aproppriate connections on the XLR [HERE](https://tombenedict.wordpress.com/2016/03/05/diy-microphone-em172-capsule-and-xlr-plug/)
