@@ -27,4 +27,5 @@ Front view of my DIY SASS
 * drill holes for the cables into the yoga block
 * put cables through yoga block
 * solder electrolytic capacitor and resistor and GND connection to XLR plug (for details look [HERE](https://tombenedict.wordpress.com/2016/03/05/diy-microphone-em172-capsule-and-xlr-plug/) )
+![]()
 * solder cable ends to aproppriate connections on the XLR [HERE](https://tombenedict.wordpress.com/2016/03/05/diy-microphone-em172-capsule-and-xlr-plug/)
