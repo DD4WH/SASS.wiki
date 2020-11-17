@@ -1,5 +1,3 @@
-# Literature and links
-
 ## Original description
 
 Billingsley, M. & B. Bartlett (1990): Practical field recording applications: an improved stereo microphone array using boundary technology. - Journal of Audio Engineering Society 38(7/8): 553-565.
