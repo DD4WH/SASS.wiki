@@ -8,3 +8,7 @@
 * 2 x electrolytic capacitor at least 4.7µF 25V
 * 2 x 22 KOhms resistors
 * acoustic foam block ["should block frequencies above 1200Hz by more than 3dB per inch"]. I used "Basotect", but that is probably overkill 
+* aluminium or metal sheet (<= 0.8mm thick), 150mm x 400mm
+
+## Assembly
+
