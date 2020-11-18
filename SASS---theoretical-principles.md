@@ -1,7 +1,6 @@
+tbd
+
 ## Human hearing
-
-
-
 
 ## Construction principle
 
