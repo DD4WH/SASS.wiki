@@ -1,4 +1,3 @@
-tbc
 
 ## Human spatial hearing
 The recognition of spatial hearing in humans is based on the fact, that we have two ears (with a distance of about 16-18cm) that can perceive and analyse sound simultaneously. Thus, the human brain can use these two different cues to distinguish the direction and distance of the incoming sound. This is achieved in our brain by:
