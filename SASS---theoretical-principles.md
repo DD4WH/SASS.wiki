@@ -3,11 +3,19 @@ tbc
 ## Human spatial hearing
 The recognition of spatial hearing in humans is based on the fact, that we have two ears (with a distance of about 16-18cm) that can perceive and analyse sound simultaneously. Thus, the human brain can use these two different cues to distinguish the direction and distance of the incoming sound. This is achieved in our brain by:
 
-* comparing the time difference of arrival (TDOA) of the sound arriving at the ears: An 18cm distance corresponds to a time difference of about 53msec at a 340m/s sound of speed. 
+* comparing the phase (position of a sound wave in time) of the sound arriving at the ears: the phase at one ear differs from that of the other ear because of earlier arrival of the sound wave (speed of sound is 340m/sec) and from diffractions caused by the head and outer ear tissues. Theoretically, phase differences can only be used by the human brain to localize sound cues up to about 950Hz [f = c / lambda, c = 340m/sec; lambda = 36cm --> double ear distance], because phase differences become ambitious, if half the wavelength of the perceived sound frequency approaches the distance between the ears (18cm). However, time differences in arrival of the sound at each ear play a large role even in higher frequencies, but only for transients, but not for continuous sounds. Sounds below about 200Hz cannot be localized, because the phase differences are too small  
 
-* comparing the sound pressure levels arriving in each ear: The head, nose and associated tissues of our face shadow and dampen the sound depending on frequency: thus the brain can  
+* comparing the sound pressure levels arriving in each ear: The head, nose and associated tissues of our face shadow and dampen the sound depending on frequency: thus the brain can judge the direction of arrival of sound by comparing sound pressure levels in each ear. For low frequencies (<1500Hz) the sound is not dampened enough by the head in order to make the amplitude differences large enough, so amplitude differences only contribute to spatial hearing above about 1500Hz.
+
+Which of these principles is used by the human brain to determine spatial perception is highly dependent on the frequency of the incoming sound: low frequencies (200 - 700Hz) are judged by phase differences, whereas amplitude differences are used above 1500Hz. In the transition zone (700-1500Hz), both principles are used, below 200Hz spatial recognition is not possible. 
+ 
 
 ## Construction principle of the SASS
+A spatial recording system has -in general- to be as similar as possible to the human head in order to account for the phase, time and amplitude differences in the above-mentioned frequency bands.
+
+
+
+
 
 ## Advantages over other mic arrays for stereo recording
 
