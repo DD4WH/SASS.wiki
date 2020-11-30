@@ -12,10 +12,16 @@ Which of these principles is used by the human brain to determine spatial percep
 ## Construction principle of the SASS
 A spatial recording system has -in general- to be as similar as possible to the human head in order to account for the phase, time and amplitude differences in the above-mentioned frequency bands. Michael Billingsley and Bruce Bartlett have designed such a system which enables to record the spatial sound perception of the human ears which is headphone AND stereo speaker compatible (Billingsley 1986, Bartlett & Billingsley 1990, Billingsley & Bartlett 1990).
 
-The SASS utilizes two omnidirectional microphones capsules (in my SASS, I use two parallel-wired EM272 for each side) coupled with two wooden boundary plates and an acoustic baffle, which together mimic some of the defractive and absorptive qualities of the human head. The microphone capsules are spaced at a distance of 18cm to provide both time-of-arrival and head-shadow cues essential for accurate localization. The wooden boundaries are arranged at an angle of 110 degrees in order to provide a rearward sound acceptance angle for each side of the array of 125 degrees, which corresponds to the human ear characteristics. The area between the microphones is filled with a  baffle constructed from acoustic foam (), which attenuates frequencies above 1000Hz at a rate of at least 3dB per inch.     
+The SASS utilizes two omnidirectional microphones capsules (in my SASS, I use two parallel-wired EM272 for each side) coupled with two wooden boundary plates and an acoustic baffle, which together mimic some of the defractive and absorptive qualities of the human head. The microphone capsules are spaced at a distance of 18cm to provide both time-of-arrival and head-shadow cues essential for accurate localization. The wooden boundaries are arranged at an angle of 110 degrees in order to provide a rearward sound acceptance angle for each side of the array of 125 degrees, which corresponds to the human ear characteristics. The area between the microphones is filled with a  baffle constructed from acoustic foam (Basotect), which attenuates frequencies above 1000Hz at a rate of at least 3dB per inch. By using a baffle to attenuate frequencies above 1000Hz, we achieve that phase differences can be used unambitously at these frequencies to detect spatial arrangement of sound by using amplitude differences rather than confusing phase errors (which can only be detected correctly up to 900Hz by phase differences).    
 
+## Stereo localization characteristics
+1.) at low frequencies (< 500Hz), the SASS produces equal sound amplitude at both mics, with direction-dependent delay between channels. 
+2.) at frequencies between 500 and 1500Hz, the stereo localization fo the SASS is mainly due to time or phase diffences between channels
+3.) at midfrequencies (1.5 to 3kHz), the localization is due ti a combination off time and intensity differences
+4.) at high frequencies above 4kHz, localization is mainly due to intensity differences.
 
-
+In other words, the localization mechanism of the SASS crosses over from arrival-time differences to intensity differences in the vicinity of 2000Hz 
+(Bartlett & billingsley 1990).
 
 
 ## Advantages over other mic arrays for stereo recording
