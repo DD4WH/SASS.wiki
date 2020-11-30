@@ -28,6 +28,6 @@ In other words, the localization mechanism of the SASS crosses over from arrival
 
 
 ## Advantages over other mic arrays for stereo recording
-
+* **Dummy Heads** can provide very good near-to-perfect stereo respresentation of sound. However, if played by speaker systems, the sound can be horrible. Also, the stereo representation is dependent to a large extent on the indiviual shape of the ears pinnae, which differ largely between different humans. 
 
 
