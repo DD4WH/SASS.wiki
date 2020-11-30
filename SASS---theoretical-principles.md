@@ -28,6 +28,10 @@ In other words, the localization mechanism of the SASS crosses over from arrival
 
 
 ## Advantages over other mic arrays for stereo recording
-* **Dummy Heads** can provide very good near-to-perfect stereo respresentation of sound. However, if played by speaker systems, the sound can be horrible. Also, the stereo representation is dependent to a large extent on the indiviual shape of the ears pinnae, which differ largely between different humans. 
+* **Dummy Heads** can provide very good near-to-perfect stereo respresentation of sound. However, if played by speaker systems, the sound is poorly focused spatialy. Also, the stereo representation is dependent to a large extent on the indiviual shape of the ears pinnae, which differ largely between different humans. The SASS recordings can be played over headphones and speakers and provides a good spatial representation without spectral distortion on both systems.
 
+* **Spaced array** uses two or three mics aiming at the desired sound and is spaced several centimetres or metres apart. Time differences between channels create the stereo images. The spaced array has poorly focused imaging, is not mono compatible and has extreme phase differences between channels. 
 
+* **Coincident pair (Blumlein, X-Y, Soundfield, M-S)** uses non-spaced, angled directional mics. Amplitude differences between channels create the stereo images. The mics have off-axis coloration and reduced low end response. 
+
+* **Near conincident array (ORTF, NOS)** uses a pair of directional mics angled and spaced a few centimetres apart horizontally. Time and amplitude differences between channels create the stereo images. Phase cancellation can occur when combined to mono channels and many mics used with his technique have weak low end or off-axis coloration.  
