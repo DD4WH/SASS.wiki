@@ -16,8 +16,11 @@ The SASS utilizes two omnidirectional microphones capsules (in my SASS, I use tw
 
 ## Stereo localization characteristics
 1.) at low frequencies (< 500Hz), the SASS produces equal sound amplitude at both mics, with direction-dependent delay between channels. 
+
 2.) at frequencies between 500 and 1500Hz, the stereo localization fo the SASS is mainly due to time or phase diffences between channels
+
 3.) at midfrequencies (1.5 to 3kHz), the localization is due ti a combination off time and intensity differences
+
 4.) at high frequencies above 4kHz, localization is mainly due to intensity differences.
 
 In other words, the localization mechanism of the SASS crosses over from arrival-time differences to intensity differences in the vicinity of 2000Hz 
