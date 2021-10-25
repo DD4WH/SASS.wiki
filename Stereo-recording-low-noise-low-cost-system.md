@@ -30,7 +30,11 @@ POWER SUPPLY:
 * always use an additional lowpass filter at the Vcc input of the preamp: I used a 10 Ohm resistor and 470µF electrolytic cap --> very quiet power now
 * again: ESP has a perfect solution: https://sound-au.com/project05d.htm
 * please support ESP by buying their products, they also sell a PCB for this power supply!
+![](https://user-images.githubusercontent.com/14326464/138738359-b8c0bf40-4fa2-4da4-aaf3-75188d38191e.png)
 ![](https://user-images.githubusercontent.com/14326464/138738437-0daecec3-3d12-4345-868a-d5c29704df8f.png)
+
+The wall plug produces an AC output of about 15 Volts and was found in my juke box. Do not mess with main current!!! Use / Buy a wall plug that outputs AC low voltage.
+![](https://user-images.githubusercontent.com/14326464/138738273-539001d7-5aff-4314-85dd-84724049071b.png)
 
 
 I modified an existing cigar box to take the two microphones. This corresponds to a Stereo AB40 setup, which captures stereo soundscapes quite nicely (but not nearly as good as a SASS :-)).
