@@ -15,6 +15,7 @@ MICROPHONES:
 PREAMP:
 * this is more a driver than a preamp, it has only 10dB of gain, but is ultra-low-noise
 * it was designed by ESP: https://sound-au.com/project93.htm
+* the additional supply voltage filter (10 Ohms & 470µF) is a MUST !
 * please support ESP by buying their products, they also sell a PCB for this preamp!
 ![](https://user-images.githubusercontent.com/14326464/138737746-ebd0d6e9-8e20-460f-9bcd-24f60a69da52.png)
 ![](https://user-images.githubusercontent.com/14326464/138738621-28d05b19-fcfe-441a-99be-87752631a456.png)
