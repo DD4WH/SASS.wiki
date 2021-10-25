@@ -43,5 +43,9 @@ The distance between the microphones is 40cm and corresponds to a Stereo AB40 se
 
 ![](https://user-images.githubusercontent.com/14326464/138737552-c93643c9-ee79-4fbc-a791-f284ee20b7e9.png)
 
+If you only need a MONO setup, just use only one mic and one preamp. :-)
 
+Have fun in building !
+
+I will upload sample recordings in the next days.
 
