@@ -54,5 +54,8 @@ If you only need a MONO setup, just use only one mic and one preamp. :-)
 
 Have fun in building !
 
-I will upload sample recordings in the next days.
+This is a recording with exactly this setup (powered by 9 V battery), recorded on an Android smartphone using USB digital input:
+https://github.com/DD4WH/SASS/blob/main/Waldkauz_Dresdner%20Heide_2021_09_03.mp3
+
+I will upload more sample recordings in the next days.
 
