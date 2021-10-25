@@ -16,7 +16,7 @@ MICROPHONES:
 PREAMP:
 * this is more a driver than a preamp, it has only 10dB of gain, but is ultra-low-noise
 * it was designed by ESP: https://sound-au.com/project93.htm
-* the additional supply voltage filter (10 Ohms & 470µF) is a MUST !
+* the additional supply voltage filter (10 Ohms & 470µF) is a MUST, if you use a power supply !
 * Transistors can be exchanged: 2N4401 == BC549, 2N4403 == BC559
 * please support ESP by buying their products, they also sell a PCB for this preamp!
 
@@ -24,7 +24,7 @@ PREAMP:
 ![](https://user-images.githubusercontent.com/14326464/138738621-28d05b19-fcfe-441a-99be-87752631a456.png)
 
 USB AUDIO INTERFACE WITH STEREO MIC INPUT:
-* most cheap USB audio interfaces are MONO input, so whatch out for what you buy!
+* most cheap USB audio interfaces are MONO input, so watch out for what you buy!
 
 
 
@@ -34,14 +34,16 @@ POWER SUPPLY:
 * always use an additional lowpass filter at the Vcc input of the preamp: I used a 10 Ohm resistor and 470µF electrolytic cap --> very quiet power now
 * again: ESP has a perfect solution: https://sound-au.com/project05d.htm
 * please support ESP by buying their products, they also sell a PCB for this power supply!
+
 ![](https://user-images.githubusercontent.com/14326464/138738359-b8c0bf40-4fa2-4da4-aaf3-75188d38191e.png)
 ![](https://user-images.githubusercontent.com/14326464/138738437-0daecec3-3d12-4345-868a-d5c29704df8f.png)
 
-The wall plug produces an AC output of about 15 Volts and was found in my juke box. Do not mess with main current!!! Use / Buy a wall plug that outputs AC low voltage.
+The wall plug produces an AC output of about 15 Volts and was found in my juke box. Never mess with main current, it can kill you !!! Use / Buy a wall plug that is well isolated and already outputs AC low voltage (16 Volts).
+
 ![](https://user-images.githubusercontent.com/14326464/138738273-539001d7-5aff-4314-85dd-84724049071b.png)
 
 
-I modified an existing cigar box to take the components (except for the power supply, which has its own box. The two EM272 microphones are fixed on an aluminium tube and carry a plug to plug into the cigar box. The preamp is inside a shielded tin box. You can see the shielded cable from the mics to the preamp and from the preamp to the 3.5mm plug which plugs into the Stereo USB audio interface (UGREEN). The 9 Volt battery is replaced by the output of the low noise power supply for the longterm monitoring setup. In the latter setup the USB-A pülug of the soundcard goes into the BirdNET-Pi. For the field recording setup this goes into an OTG-USB-C-adapter for my smartphone.
+I modified an existing cigar box to take the components (except for the power supply, which has its own shielded box). The two EM272 microphones are fixed on an aluminium tube and carry a plug to plug into the cigar box. The preamp is inside a shielded tin box. You can see the shielded cable from the mics to the preamp and from the preamp to the 3.5mm plug which plugs into the Stereo USB audio interface (UGREEN). The 9 Volt battery is replaced by the output of the low noise power supply for the longterm monitoring setup. In the latter setup (2) the USB-A plug of the soundcard goes into the BirdNET-Pi. For the field recording setup (1) this goes into an OTG-USB-C-adapter for my smartphone.
 
 The distance between the microphones is 40cm and corresponds to a Stereo AB40 setup, which captures stereo soundscapes quite nicely (but not nearly as good as a SASS :-)).
 
