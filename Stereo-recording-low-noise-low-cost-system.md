@@ -37,7 +37,10 @@ The wall plug produces an AC output of about 15 Volts and was found in my juke b
 ![](https://user-images.githubusercontent.com/14326464/138738273-539001d7-5aff-4314-85dd-84724049071b.png)
 
 
-I modified an existing cigar box to take the two microphones. This corresponds to a Stereo AB40 setup, which captures stereo soundscapes quite nicely (but not nearly as good as a SASS :-)).
+I modified an existing cigar box to take the components (except for the power supply, which has its own box. The two EM272 microphones are fixed on an aluminium tube and carry a plug to plug into the cigar box. The preamp is inside a shielded tin box. You can see the shielded cable from the mics to the preamp and from the preamp to the 3.5mm plug which plugs into the Stereo USB audio interface (UGREEN). The 9 Volt battery is replaced by the output of the low noise power supply for the longterm monitoring setup. In the latter setup the USB-A pülug of the soundcard goes into the BirdNET-Pi. For the field recording setup this goes into an OTG-USB-C-adapter for my smartphone.
+
+The distance between the microphones is 40cm and corresponds to a Stereo AB40 setup, which captures stereo soundscapes quite nicely (but not nearly as good as a SASS :-)).
+
 ![](https://user-images.githubusercontent.com/14326464/138737552-c93643c9-ee79-4fbc-a791-f284ee20b7e9.png)
 
 
