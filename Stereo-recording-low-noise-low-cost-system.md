@@ -17,9 +17,13 @@ PREAMP:
 * it was designed by ESP: https://sound-au.com/project93.htm
 * please support ESP by buying their products, they also sell a PCB for this preamp!
 
+USB AUDIO INTERFACE WITH STEREO MIC INPUT:
+* most cheap USB audio interfaces are MONO input, so whatch out for what you buy!
+
 POWER SUPPLY:
-* best is a 9Volt battery
+* best is a 9 Volt battery, it is superduper low noise
 * if using a power supply, it has to be a very low noise type
+* always use an additional lowpass filter at the Vcc input of the preamp: I used a 10 Ohm resistor and 470µF electrolytic cap --> very quiet power now
 * again: ESP has a perfect solution: https://sound-au.com/project05d.htm
 * please support ESP by buying their products, they also sell a PCB for this power supply!
 
