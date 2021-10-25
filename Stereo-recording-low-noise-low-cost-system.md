@@ -54,7 +54,7 @@ If you only need a MONO setup, just use only one mic and one preamp. :-)
 
 Have fun in building !
 
-This is a recording with exactly this setup (powered by 9 V battery), recorded on an Android smartphone using USB digital input (featuring Tawny Owl, cricket _Nemobius sylvestris _and bush crickets _Tettigonia viridissima _and _Pholidoptera griseoaptera_):
+This is a recording with exactly this setup (powered by 9 V battery), recorded on an Android smartphone using USB digital input (featuring Tawny Owl, cricket _Nemobius sylvestris_ and bush crickets _Tettigonia viridissima_ and _Pholidoptera griseoaptera_):
 https://github.com/DD4WH/SASS/blob/main/Waldkauz_Dresdner%20Heide_2021_09_03.mp3
 
 I will upload more sample recordings in the next days.
