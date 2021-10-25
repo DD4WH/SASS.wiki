@@ -16,9 +16,13 @@ PREAMP:
 * this is more a driver than a preamp, it has only 10dB of gain, but is ultra-low-noise
 * it was designed by ESP: https://sound-au.com/project93.htm
 * please support ESP by buying their products, they also sell a PCB for this preamp!
+![](https://user-images.githubusercontent.com/14326464/138737746-ebd0d6e9-8e20-460f-9bcd-24f60a69da52.png)
+![](https://user-images.githubusercontent.com/14326464/138738621-28d05b19-fcfe-441a-99be-87752631a456.png)
 
 USB AUDIO INTERFACE WITH STEREO MIC INPUT:
 * most cheap USB audio interfaces are MONO input, so whatch out for what you buy!
+
+
 
 POWER SUPPLY:
 * best is a 9 Volt battery, it is superduper low noise
@@ -26,8 +30,11 @@ POWER SUPPLY:
 * always use an additional lowpass filter at the Vcc input of the preamp: I used a 10 Ohm resistor and 470µF electrolytic cap --> very quiet power now
 * again: ESP has a perfect solution: https://sound-au.com/project05d.htm
 * please support ESP by buying their products, they also sell a PCB for this power supply!
+![](https://user-images.githubusercontent.com/14326464/138738437-0daecec3-3d12-4345-868a-d5c29704df8f.png)
+
 
 I modified an existing cigar box to take the two microphones. This corresponds to a Stereo AB40 setup, which captures stereo soundscapes quite nicely (but not nearly as good as a SASS :-)).
+![](https://user-images.githubusercontent.com/14326464/138737552-c93643c9-ee79-4fbc-a791-f284ee20b7e9.png)
 
 
 
