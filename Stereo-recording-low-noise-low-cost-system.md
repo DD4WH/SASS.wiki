@@ -6,6 +6,6 @@ I use it for two purposes:
 
 2.) Permanent ornithological monitoring with BirdNET-Pi
 
-https://user-images.githubusercontent.com/14326464/138738532-683b8407-de9f-4c59-bab1-38e3cacf5ced.png
+![](https://user-images.githubusercontent.com/14326464/138738532-683b8407-de9f-4c59-bab1-38e3cacf5ced.png)
 
 
