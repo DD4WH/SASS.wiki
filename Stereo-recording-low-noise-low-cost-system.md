@@ -46,6 +46,10 @@ The wall plug produces an AC output of about 15 Volts and was found in my juke b
 
 
 Here are some hopefully self-explanatory photographs to illustrate the building process of the mic hardware:
+* the shield of the mic cable is NOT connected to the case of the electret mic
+* the shield of the mic cable is connected to the self-adhesive copper foil
+* the other end of the shield of the mic cable is connected to the GND pin of the preamp 
+
 ![](https://user-images.githubusercontent.com/14326464/139100589-82296018-322d-419b-87b2-23a062a0760c.png)
 ![](https://user-images.githubusercontent.com/14326464/139100667-a61e5a57-81d3-45ea-a736-39942b7906a1.png)
 ![](https://user-images.githubusercontent.com/14326464/139100744-67d6b8d6-54a8-4949-bc44-54203db2555a.png)
