@@ -12,6 +12,7 @@ I use it for two purposes:
 MICROPHONES:
 * EM 272 with low self-noise: they have the lowest noise when the bias voltage is about 8 to 9 Volts
 * mic capsule EM272 [SNR 80dB !] https://micbooster.com/gb/primo-microphone-capsules/199-primo-em272.html
+* At the moment @nilspupils experiments with the AOM-5024 electret capsules (thanks Nils, for this important hint) and it seems they are equally suited, but this has to be thoroughly tested
 
 
 PREAMP:
