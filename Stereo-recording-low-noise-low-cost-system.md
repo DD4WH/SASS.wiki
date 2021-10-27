@@ -45,9 +45,12 @@ The wall plug produces an AC output of about 15 Volts and was found in my juke b
 
 
 Here are some hopefully self-explanatory photographs to illustrate the building process of the mic hardware:
-
-
-
+![](https://user-images.githubusercontent.com/14326464/139100589-82296018-322d-419b-87b2-23a062a0760c.png)
+![](https://user-images.githubusercontent.com/14326464/139100667-a61e5a57-81d3-45ea-a736-39942b7906a1.png)
+![](https://user-images.githubusercontent.com/14326464/139100744-67d6b8d6-54a8-4949-bc44-54203db2555a.png)
+![](https://user-images.githubusercontent.com/14326464/139100807-5f42eec9-a206-4a40-bd3d-b6b7f8c758f9.png)
+![](https://user-images.githubusercontent.com/14326464/139100865-a640ee01-211d-497d-a792-e7d1121bd672.png)
+![](https://user-images.githubusercontent.com/14326464/139100910-eb73feff-2027-4953-87a2-3592d261d647.png)
 
 I modified an existing cigar box to take the components (except for the power supply, which has its own shielded box). The two EM272 microphones are fixed on an aluminium tube and carry a plug to plug into the cigar box. The preamp is inside a shielded tin box. You can see the shielded cable from the mics to the preamp and from the preamp to the 3.5mm plug which plugs into the Stereo USB audio interface (UGREEN). The 9 Volt battery is replaced by the output of the low noise power supply for the longterm monitoring setup. In the latter setup (2) the USB-A plug of the soundcard goes into the BirdNET-Pi. For the field recording setup (1) this goes into an OTG-USB-C-adapter for my smartphone.
 
