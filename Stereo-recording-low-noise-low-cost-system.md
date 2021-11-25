@@ -22,7 +22,6 @@ PREAMP:
 * Transistors can be exchanged: 2N4401 == BC549, 2N4403 == BC559
 * please support ESP by buying their products, they also sell a PCB for this preamp!
 
-![](https://user-images.githubusercontent.com/14326464/138737746-ebd0d6e9-8e20-460f-9bcd-24f60a69da52.png)
 ![](https://user-images.githubusercontent.com/14326464/138738621-28d05b19-fcfe-441a-99be-87752631a456.png)
 ![](https://user-images.githubusercontent.com/14326464/143482215-472583b9-0e96-4047-9f8c-331a6e012521.jpg)
 ![](https://user-images.githubusercontent.com/14326464/143483425-e0a5869a-9273-4b71-a1c4-b9b8d93a5f4e.jpg)
