@@ -24,6 +24,7 @@ PREAMP:
 
 ![](https://user-images.githubusercontent.com/14326464/138737746-ebd0d6e9-8e20-460f-9bcd-24f60a69da52.png)
 ![](https://user-images.githubusercontent.com/14326464/138738621-28d05b19-fcfe-441a-99be-87752631a456.png)
+![](https://user-images.githubusercontent.com/14326464/143482215-472583b9-0e96-4047-9f8c-331a6e012521.jpg)
 
 USB AUDIO INTERFACE WITH STEREO MIC INPUT:
 * most cheap USB audio interfaces are MONO input, so watch out for what you buy!
