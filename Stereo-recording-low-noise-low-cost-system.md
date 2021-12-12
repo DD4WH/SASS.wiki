@@ -20,11 +20,16 @@ PREAMP:
 * it was designed by ESP: https://sound-au.com/project93.htm
 * the additional supply voltage filter (10 Ohms & 470µF) is a MUST, if you use a power supply !
 * Transistors can be exchanged: 2N4401 == BC549, 2N4403 == BC559
+* use unbalanced/asymmetric output of the preamp: use GND, not OUT-
+* do not connect shielding of the cables, except for output end of preamp, where shield is connected to GND. Do not connect shield of the other end of the mic output cable. (Still experimenting with this...)
+* Do not use more than 10dB of gain, it's more than enough
+
 * please support ESP by buying their products, they also sell a PCB for this preamp!
 
 ![](https://user-images.githubusercontent.com/14326464/138738621-28d05b19-fcfe-441a-99be-87752631a456.png)
-![](https://user-images.githubusercontent.com/14326464/143482215-472583b9-0e96-4047-9f8c-331a6e012521.jpg)
-![](https://user-images.githubusercontent.com/14326464/143483425-e0a5869a-9273-4b71-a1c4-b9b8d93a5f4e.jpg)
+![](https://user-images.githubusercontent.com/14326464/145672721-f5bf2730-d6be-4adc-b5ba-296bfe878023.jpg)
+![](https://user-images.githubusercontent.com/14326464/145672739-41879121-be46-4615-81ca-13e82bfbf9cc.jpg)
+
 
 USB AUDIO INTERFACE WITH STEREO MIC INPUT:
 * most cheap USB audio interfaces are MONO input, so watch out for what you buy!
