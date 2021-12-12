@@ -16,11 +16,11 @@ MICROPHONES:
 
 
 PREAMP:
-* this is more a driver than a preamp, it has only 10dB of gain, but is ultra-low-noise
+* this is more a driver than a preamp, it has only 10dB of gain, but is ultra-low-noise --> the upper row of components is the preamp, the lower row of components is the power supply
 * it was designed by ESP: https://sound-au.com/project93.htm
 * the additional supply voltage filter (10 Ohms & 470µF) is a MUST, if you use a power supply !
 * Transistors can be exchanged: 2N4401 == BC549, 2N4403 == BC559
-* use unbalanced/asymmetric output of the preamp: use GND, not OUT-
+* for our purpose of feeding an unbalanced input of a USB audio sound card: Please use unbalanced/asymmetric output of the preamp: use GND, not OUT-
 * do not connect shielding of the cables, except for output end of preamp, where shield is connected to GND. Do not connect shield of the other end of the mic output cable. (Still experimenting with this...)
 * Do not use more than 10dB of gain, it's more than enough
 
