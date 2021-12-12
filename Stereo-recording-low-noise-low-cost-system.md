@@ -28,8 +28,9 @@ PREAMP:
 
 ![](https://user-images.githubusercontent.com/14326464/138738621-28d05b19-fcfe-441a-99be-87752631a456.png)
 ![](https://user-images.githubusercontent.com/14326464/145672721-f5bf2730-d6be-4adc-b5ba-296bfe878023.jpg)
-* upper row of components --> preamp, its audio output goes to the upper waterproof connector
+* upper row of components --> preamp, its audio output goes to the upper waterproof connector. Please note that the GND connection is also connected to the shield of the audio output cable by a little solder bridge at the upper waterproof plug. This shield connection is NOT connected to anything at the other side of the cable (which has the 3.5mm audio plug for the mic input of the USB audio card.
 * the lower row of components is the power supply --> the input with 16 Volts AC goes to the lower waterproof connector, the output of the power supply (well regulated and filtered 9 Volts) feeds the preamp on the same Velcro board PCB
+
 
 
 ![](https://user-images.githubusercontent.com/14326464/145672739-41879121-be46-4615-81ca-13e82bfbf9cc.jpg)
