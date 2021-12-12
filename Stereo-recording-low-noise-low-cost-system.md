@@ -16,7 +16,7 @@ MICROPHONES:
 
 
 PREAMP:
-* this is more a driver than a preamp, it has only 10dB of gain, but is ultra-low-noise --> the upper row of components is the preamp, the lower row of components is the power supply
+* this is more a driver than a preamp, it has only 10dB of gain, but is ultra-low-noise
 * it was designed by ESP: https://sound-au.com/project93.htm
 * the additional supply voltage filter (10 Ohms & 470µF) is a MUST, if you use a power supply !
 * Transistors can be exchanged: 2N4401 == BC549, 2N4403 == BC559
@@ -28,6 +28,10 @@ PREAMP:
 
 ![](https://user-images.githubusercontent.com/14326464/138738621-28d05b19-fcfe-441a-99be-87752631a456.png)
 ![](https://user-images.githubusercontent.com/14326464/145672721-f5bf2730-d6be-4adc-b5ba-296bfe878023.jpg)
+* upper row of components --> preamp, its audio output goes to the upper waterproof connector
+* the lower row of components is the power supply --> the input with 16 Volts AC goes to the lower waterproof connector, the output of the power supply (well regulated and filtered 9 Volts) feeds the preamp on the same Velcro board PCB
+
+
 ![](https://user-images.githubusercontent.com/14326464/145672739-41879121-be46-4615-81ca-13e82bfbf9cc.jpg)
 
 
