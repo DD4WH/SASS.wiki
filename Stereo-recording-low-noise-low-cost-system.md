@@ -33,7 +33,15 @@ PREAMP:
 
 
 
+
 ![](https://user-images.githubusercontent.com/14326464/145672739-41879121-be46-4615-81ca-13e82bfbf9cc.jpg)
+
+And this is what the whole setup looks like, when you design it for rough use in the field ("waterproof"). This is a MONO setup with the microphone electret capsule mounted in a rubber mic holder and waterproofed with kitchen cellophane foil and fitted into the aluminium housing.
+
+![](https://user-images.githubusercontent.com/14326464/145672709-71020b66-0cdd-44ba-b0d0-2f4645e94077.jpg)
+
+![](https://user-images.githubusercontent.com/14326464/145362588-8b294406-7c66-4312-8c55-0aa65bf60c38.png)
+
 
 
 USB AUDIO INTERFACE WITH STEREO MIC INPUT:
