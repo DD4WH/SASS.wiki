@@ -24,7 +24,7 @@ PREAMP:
 * do not connect shielding of the cables, except for output end of preamp, where shield is connected to GND. Do not connect shield of the other end of the mic output cable. (Still experimenting with this...)
 * Do not use more than 10dB of gain, it's more than enough
 
-* please support ESP by buying their products, they also sell a PCB for this preamp!
+* please support ESP by buying their products, they also sell a PCB for this preamp! --> https://sound-au.com/
 
 ![](https://user-images.githubusercontent.com/14326464/138738621-28d05b19-fcfe-441a-99be-87752631a456.png)
 ![](https://user-images.githubusercontent.com/14326464/145672721-f5bf2730-d6be-4adc-b5ba-296bfe878023.jpg)
@@ -89,5 +89,5 @@ Have fun in building !
 This is a recording with exactly this setup (powered by 9 V battery), recorded on an Android smartphone using USB digital input (featuring Tawny Owl, cricket _Nemobius sylvestris_ and bush crickets _Tettigonia viridissima_ and _Pholidoptera griseoaptera_):
 https://github.com/DD4WH/SASS/blob/main/Waldkauz_Dresdner%20Heide_2021_09_03.mp3
 
-I will upload more sample recordings in the next days.
+
 
