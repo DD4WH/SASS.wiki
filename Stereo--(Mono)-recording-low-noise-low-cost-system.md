@@ -45,7 +45,11 @@ And this is what the whole setup looks like, when you design it for rough use in
 
 This is a different version with TWO microphone capsules at the sides of the aluminium box, approaching some Stereo effect:
 
+![](https://user-images.githubusercontent.com/14326464/146350683-f984b053-248c-4c39-9cdb-4fb82fc227b9.JPG)
 
+![](https://user-images.githubusercontent.com/14326464/146350688-343443c5-48dc-46d2-95e7-5c2e3de77b3c.JPG)
+
+![](https://user-images.githubusercontent.com/14326464/146350691-81962b4a-48db-4262-bee2-845883ee9a8e.JPG)
 
 
 USB AUDIO INTERFACE WITH STEREO MIC INPUT:
