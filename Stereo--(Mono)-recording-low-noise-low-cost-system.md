@@ -43,6 +43,10 @@ And this is what the whole setup looks like, when you design it for rough use in
 ![](https://user-images.githubusercontent.com/14326464/145362588-8b294406-7c66-4312-8c55-0aa65bf60c38.png)
 
 
+This is a different version with TWO microphone capsules at the sides of the aluminium box, approaching some Stereo effect:
+
+
+
 
 USB AUDIO INTERFACE WITH STEREO MIC INPUT:
 * most cheap USB audio interfaces are MONO input, so watch out for what you buy!
